@@ -1,0 +1,18 @@
+{
+  "age_corrected_comparisons": 52,
+  "age_corrected_runner_comparisons": 68,
+  "age_corrected_runner_gses": 44,
+  "age_corrected_runner_sample_rows": 7219,
+  "formal_results_artifact": "intervention_analysis/config/valid_interventions_77.csv",
+  "formal_results_lineage": "Frozen finalized result anchor retained in this repository; no external runtime source is required.",
+  "manifest_scope": "all eligible comparison/sample context within each of the 64 final GSEs; final output is filtered to the frozen 77 comparison IDs after prediction and testing",
+  "matrix_total_expected_bytes": 30793620077,
+  "model_metadata": "biological_age_prediction_and_mortality_analysis/model_weights/biometaclock_672_participants_metadata.json",
+  "model_weights": "biological_age_prediction_and_mortality_analysis/model_weights/biometaclock_672_participants_weights.csv",
+  "n_gse": 64,
+  "n_interventions": 77,
+  "paired_no_age_comparisons": 25,
+  "paired_no_age_runner_comparisons": 62,
+  "paired_no_age_runner_gses": 20,
+  "paired_no_age_runner_sample_rows": 998
+}

@@ -1,0 +1,31 @@
+{
+  "cohorts": {
+    "fhs": {
+      "sample": "FHS Offspring exam 8",
+      "n": 2606,
+      "deaths": 929,
+      "adjustment": [
+        "age",
+        "sex",
+        "DNAm laboratory"
+      ]
+    },
+    "whi": {
+      "sample": "WHI BA23 enrollment",
+      "n": 2127,
+      "deaths": 894,
+      "adjustment": [
+        "age",
+        "race"
+      ]
+    }
+  },
+  "fit": "lifelines CoxPHFitter, primary specification, penalizer=0, Wald 95% intervals, per population SD of each score",
+  "analysis_date": "2026-11-12",
+  "upstream_table_sha256": {
+    "cox_results.csv": "8a11ae7801df8374cf7d8311b344c0aab7bae85e2879c4c0387b12cc595cb5ec"
+  },
+  "plot_input_sha256": {
+    "fhs_whi_cox_coefficients_standardized_source_data.csv": "98a66ad84e7c62dd9eb53c1cbe739a9b640eff8368b9a836401d82a1def30f81"
+  }
+}

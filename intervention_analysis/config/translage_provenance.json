@@ -1,0 +1,13 @@
+{
+  "snapshot_date": "2026-08-26",
+  "catalog_url": "https://www.translage.io/data/datatables/dataset_metadata.csv",
+  "catalog_rows": 179,
+  "candidate_rows": 95,
+  "official_cleaned_rows": 23,
+  "selected_analyses": 19,
+  "selected_public_accessions": 13,
+  "catalog_scope": "Catalog rows are matched to reviewed dataset IDs; additional unreviewed entries do not expand the analysis family.",
+  "inventory_scope": "23 official cleaned files inventoried on 2026-08-26; no dynamic directory discovery.",
+  "supplement_source_doi": "10.1101/2025.10.16.682960",
+  "supplement_source_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12632989/supplementaryFiles"
+}

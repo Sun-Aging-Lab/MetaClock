@@ -1,0 +1,24 @@
+TranslAGE Dataset ID,Public ID,root_url,file_url,file_name,content_length_bytes,Time (Days),Need permission to release
+E-MTAB-12527_HDG,E-MTAB-12527,https://files.dborr.us/E-MTAB-12527_HDG/,https://files.dborr.us/E-MTAB-12527_HDG/E-MTAB-12527_HDG_cleaned.Rdata,E-MTAB-12527_HDG_cleaned.Rdata,1072822264,540.0,No
+E-MTAB-12527_MED,E-MTAB-12527,https://files.dborr.us/E-MTAB-12527_MED/,https://files.dborr.us/E-MTAB-12527_MED/E-MTAB-12527_MED_cleaned.Rdata,E-MTAB-12527_MED_cleaned.Rdata,988098394,540.0,No
+E-MTAB-12527_greenMED,E-MTAB-12527,https://files.dborr.us/E-MTAB-12527_GreenMED/,https://files.dborr.us/E-MTAB-12527_GreenMED/E-MTAB-12527_GreenMED_cleaned.Rdata,E-MTAB-12527_GreenMED_cleaned.Rdata,1060636952,540.0,No
+E-MTAB-3161,E-MTAB-3161,https://files.dborr.us/E-MTAB-3161/,https://files.dborr.us/E-MTAB-3161/E-MTAB-3161_cleaned.Rdata,E-MTAB-3161_cleaned.Rdata,89700027,182.5,No
+E-MTAB-4931-dialysis,E-MTAB-4931,https://files.dborr.us/E-MTAB-4931-dialysis/,https://files.dborr.us/E-MTAB-4931-dialysis/E-MTAB-4931-dialysis_cleaned.Rdata,E-MTAB-4931-dialysis_cleaned.Rdata,89573635,365.0,No
+E-MTAB-4931-transplant,E-MTAB-4931,https://files.dborr.us/E-MTAB-4931-transplant/,https://files.dborr.us/E-MTAB-4931-transplant/E-MTAB-4931-transplant_cleaned.Rdata,E-MTAB-4931-transplant_cleaned.Rdata,89793237,365.0,No
+E-MTAB-8956_Exercise,E-MTAB-8956,https://files.dborr.us/E-MTAB-8956_Ex/,https://files.dborr.us/E-MTAB-8956_Ex/E-MTAB-8956_Ex_cleaned.Rdata,E-MTAB-8956_Ex_cleaned.Rdata,743607547,548.0,No
+E-MTAB-8956_LowCarb,E-MTAB-8956,https://files.dborr.us/E-MTAB-8956_LC/,https://files.dborr.us/E-MTAB-8956_LC/E-MTAB-8956_LC_cleaned.Rdata,E-MTAB-8956_LC_cleaned.Rdata,743709088,548.0,No
+E-MTAB-8956_LowCarb w Exercise,E-MTAB-8956,https://files.dborr.us/E-MTAB-8956_LC_PA/,https://files.dborr.us/E-MTAB-8956_LC_PA/E-MTAB-8956_LC_PA_cleaned.Rdata,E-MTAB-8956_LC_PA_cleaned.Rdata,374564618,548.0,No
+E-MTAB-8956_LowCarb wo Exercise,E-MTAB-8956,https://files.dborr.us/E-MTAB-8956_LC_NoPA/,https://files.dborr.us/E-MTAB-8956_LC_NoPA/E-MTAB-8956_LC_NoPA_cleaned.Rdata,E-MTAB-8956_LC_NoPA_cleaned.Rdata,374608160,548.0,No
+E-MTAB-8956_LowFat,E-MTAB-8956,https://files.dborr.us/E-MTAB-8956_LF/,https://files.dborr.us/E-MTAB-8956_LF/E-MTAB-8956_LF_cleaned.Rdata,E-MTAB-8956_LF_cleaned.Rdata,743670827,548.0,No
+E-MTAB-8956_LowFat w Exercise,E-MTAB-8956,https://files.dborr.us/E-MTAB-8956_LF_PA/,https://files.dborr.us/E-MTAB-8956_LF_PA/E-MTAB-8956_LF_PA_cleaned.Rdata,E-MTAB-8956_LF_PA_cleaned.Rdata,374551117,548.0,No
+E-MTAB-8956_LowFat wo Exercise,E-MTAB-8956,https://files.dborr.us/E-MTAB-8956_LF_NoPA/,https://files.dborr.us/E-MTAB-8956_LF_NoPA/E-MTAB-8956_LF_NoPA_cleaned.Rdata,E-MTAB-8956_LF_NoPA_cleaned.Rdata,374596304,548.0,No
+GSE191297 (2 weeks),GSE191297,https://files.dborr.us/GSE191297/,https://files.dborr.us/GSE191297/GSE191297_cleaned.Rdata,GSE191297_cleaned.Rdata,530572265,42.0,No
+GSE191297 (6 weeks),GSE191297,https://files.dborr.us/GSE191297/,https://files.dborr.us/GSE191297/GSE191297_cleaned.Rdata,GSE191297_cleaned.Rdata,530572265,42.0,No
+GSE199700,GSE199700,https://files.dborr.us/GSE199700/,https://files.dborr.us/GSE199700/GSE199700_cleaned.Rdata,GSE199700_cleaned.Rdata,541321699,98.0,No
+GSE201532,GSE201532,https://files.dborr.us/GSE201532/,https://files.dborr.us/GSE201532/GSE201532_cleaned.Rdata,GSE201532_cleaned.Rdata,88228685,90.0,No
+GSE210245,GSE210245,https://files.dborr.us/GSE210245/,https://files.dborr.us/GSE210245/GSE210245_cleaned.Rdata,GSE210245_cleaned.Rdata,236663111,77.00000215,No
+GSE217633,GSE217633,https://files.dborr.us/GSE217633/,https://files.dborr.us/GSE217633/GSE217633_cleaned.Rdata,GSE217633_cleaned.Rdata,817275207,672.0,No
+GSE240184,GSE240184,https://files.dborr.us/GSE240184/,https://files.dborr.us/GSE240184/GSE240184_cleaned.Rdata,GSE240184_cleaned.Rdata,714957141,91.25,No
+GSE54643,GSE54643,https://files.dborr.us/GSE54643/,https://files.dborr.us/GSE54643/GSE54643_cleaned.Rdata,GSE54643_cleaned.Rdata,74408882,8.0,No
+GSE63499,GSE63499,https://files.dborr.us/GSE63499/,https://files.dborr.us/GSE63499/GSE63499_cleaned.Rdata,GSE63499_cleaned.Rdata,88600726,56.0,No
+GSE74548,GSE74548,https://files.dborr.us/GSE74548/,https://files.dborr.us/GSE74548/GSE74548_cleaned.Rdata,GSE74548_cleaned.Rdata,634985555,730.0,No

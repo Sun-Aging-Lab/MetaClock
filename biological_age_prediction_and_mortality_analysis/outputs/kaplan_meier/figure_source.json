@@ -1,0 +1,39 @@
+{
+  "cohorts": {
+    "fhs": {
+      "sample": "FHS Offspring exam 8",
+      "n": 2606,
+      "deaths": 929,
+      "adjustment": [
+        "age",
+        "sex",
+        "DNAm laboratory"
+      ]
+    },
+    "whi": {
+      "sample": "WHI BA23 enrollment",
+      "n": 2127,
+      "deaths": 894,
+      "adjustment": [
+        "age",
+        "race"
+      ]
+    }
+  },
+  "fit": "lifelines KaplanMeierFitter with 95% intervals and two-sided logrank_test",
+  "groups": "Lowest and highest 20% of prediction residuals within each cohort and model",
+  "time_unit": "years",
+  "analysis_date": "2026-11-12",
+  "upstream_table_sha256": {
+    "km_curves.csv": "d7be1b82651868c7c01314028dd945b6e9a6bd0642e45e469983110bbc783293",
+    "km_logrank.csv": "b651962624aa0eeedee4da39a8d43ebf34d3b33e85cb2667bea78da8f98ec18b"
+  },
+  "plot_input_sha256": {
+    "fhs_km_curve_points.csv": "5f0702c3066688916561a798025b4246bf4ed9c09376a81fa47038c45e610ef1",
+    "fhs_km_logrank_and_deaths.csv": "727df397b6d22ef4f0c9f68aa96e4cd811fb8c6cb96891501561864d527e8c36",
+    "whi_km_curve_points.csv": "f787484a4a9b08a480b15d3a62ae47bd326a31d226b163d16c942a8b3f5b3300",
+    "whi_km_logrank_and_deaths.csv": "1d39452633f891f1785be27379fe8dd7b3f4aab9a68825e8ac9baeb25ef4e1d7"
+  },
+  "curve_input": "Supply the detailed curve-point files from a local directory with --private-curve-dir to redraw the published panels.",
+  "cohort_input": "Pass --private-cohort-dir with local follow-up and clock prediction files to refit the primary quintile comparisons and verify the published group counts and log-rank statistics."
+}
